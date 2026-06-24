@@ -1,7 +1,7 @@
 # tof-obstacle-layer
 
 Integrate a low-cost **VL53L0X / VL53L1X** Time-of-Flight (ToF) sensor into
-[Nav2](https://navigation.ros.org/) as an obstacle source, using an ESP32 as a
+[Nav2](https://docs.nav2.org/) as an obstacle source, using an ESP32 as a
 USB-serial bridge. Built and tested on **ROS 2 Humble / Ubuntu 22.04**.
 
 ![Costmap reacting to the sensor](docs/media/demo.gif)
